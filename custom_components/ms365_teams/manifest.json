@@ -7,6 +7,7 @@
   ],
   "codeowners": ["@RogerSelwyn"],
   "config_flow": true,
+  "connectivity": ["cloud"],
   "dependencies": ["http"],
   "documentation": "https://github.com/RogerSelwyn/MS365-Teams",
   "iot_class": "cloud_polling",
