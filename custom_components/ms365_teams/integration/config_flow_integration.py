@@ -19,6 +19,7 @@ from .const_integration import (
 
 INTEGRATION_CONFIG_VERSION = 2
 INTEGRATION_CONFIG_MINOR_VERSION = 0
+INTEGRATION_PERSONAL_ACCOUNT_SUPPORTED = False
 
 
 def integration_reconfigure_schema(entry_data):
