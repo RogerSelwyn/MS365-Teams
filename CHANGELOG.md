@@ -1,5 +1,59 @@
 # Changelog
 
+## v1.16.0 (2026/12/12)
+### ✨ Enhancements
+- [Add public client auth method](https://github.com/RogerSelwyn/MS365-Teams/commit/c652014f2a616d659d04fd5b725d9486d3e2ac0d) - @RogerSelwyn
+
+### 🐛 Fixes
+- [Add missing translations](https://github.com/RogerSelwyn/MS365-Teams/commit/8707efb02b31d8d832239568046d131a86ef3a43) - @RogerSelwyn
+- [Add missing translations](https://github.com/RogerSelwyn/MS365-Teams/commit/496f9b41614b9836c783c4f1547718c120ec886b) - @RogerSelwyn
+
+### 🧰 Maintenance
+- [Changes in support of Mail and remove O365 migration support](https://github.com/RogerSelwyn/MS365-Teams/commit/7aae8fd999c73b93e62519f91443b3b106554107) - @RogerSelwyn
+- [Sourcery recommendations](https://github.com/RogerSelwyn/MS365-Teams/commit/4e6c87ec07e99c0b45bc6805a9071e8788763304) - @RogerSelwyn
+- [Replace voluptuous with probatio](https://github.com/RogerSelwyn/MS365-Teams/commit/ee233303e76c03cc3acef39eb34701ae524d9179) - @RogerSelwyn
+- [Configure Renovate and remove Dependabot](https://github.com/RogerSelwyn/MS365-Teams/commit/a71d6a33022c5212c1a91149663c741eee3ede8f) - @RogerSelwyn
+- [Add support for personal account identification](https://github.com/RogerSelwyn/MS365-Teams/commit/c019bc3de782b15f6ba1d13ea7a70d82250557e7) - @RogerSelwyn
+- [Minor code tidy up](https://github.com/RogerSelwyn/MS365-Teams/commit/5d5f9a3c3a17269a33b9cc9aaf44b38f1fa062d1) - @RogerSelwyn
+- [Update workflows](https://github.com/RogerSelwyn/MS365-Teams/commit/a5c7382a1a7055d1f691ddd6240160112d201171) - @RogerSelwyn
+- [Use central renovate config](https://github.com/RogerSelwyn/MS365-Teams/commit/f08d36f9ae255cfc9d5645820fea708284eebbfe) - @RogerSelwyn
+- [Add support for integration specific migrations](https://github.com/RogerSelwyn/MS365-Teams/commit/3e2e6ba570e6e564077deb71c45f5c8ee53b22b9) - @RogerSelwyn
+- [Add connectivity method](https://github.com/RogerSelwyn/MS365-Teams/commit/cfdb4efb7ea2da7129aae3595836e42c510212b1) - @RogerSelwyn
+- [Add further support for personal account checking](https://github.com/RogerSelwyn/MS365-Teams/commit/e6bd14468a80b22cbb4afc1a19afc50434b65de0) - @RogerSelwyn
+
+### ⬆️ Dependencies
+- [update astral-sh/setup-uv action to v10.3.3](https://github.com/RogerSelwyn/MS365-Teams/commit/6be512066665b5e39dc32577b60b763a22349af5) - @renovate[bot]
+- [update dependency ruff to v0.17.4](https://github.com/RogerSelwyn/MS365-Teams/commit/43af0356fb1a8f84ddf7d8dcf1413084d17a2990) - @renovate[bot]
+- [update github/codeql-action action to v4.39.3](https://github.com/RogerSelwyn/MS365-Teams/commit/0493743f093cd65c41cd7a9ffb35f01e7f876fdf) - @renovate[bot]
+- [update dependency python to 3.15](https://github.com/RogerSelwyn/MS365-Teams/commit/6c9ab4b709a39cf2145ce65189725feecd4ef150) - @renovate[bot]
+- [update dependency ruff to v0.17.5 (#180)](https://github.com/RogerSelwyn/MS365-Teams/commit/6256f041ef7d9266734726ed868a04c7388ad3b4) - @renovate[bot]
+- [update dependency ruff to v0.17.6 (#181)](https://github.com/RogerSelwyn/MS365-Teams/commit/e74f290d651c10bf7761848fd6b67a9dd78c9918) - @renovate[bot]
+- [update github/codeql-action action to v4.39.4 (#182)](https://github.com/RogerSelwyn/MS365-Teams/commit/ac9c12f5e775443a80718ec18357629b5a282de9) - @renovate[bot]
+- [update astral-sh/setup-uv action to v10.4.0 (#183)](https://github.com/RogerSelwyn/MS365-Teams/commit/341d07ecda743d4f4edc827464ad9a42065f5e1f) - @renovate[bot]
+- [update github/codeql-action action to v4.39.5 (#184)](https://github.com/RogerSelwyn/MS365-Teams/commit/e0a5a4a1e1ec68b5c6dc1bcd5fe2783b3891693d) - @renovate[bot]
+- [update astral-sh/setup-uv action to v10.4.1 (#185)](https://github.com/RogerSelwyn/MS365-Teams/commit/6b566cf9ebd791a8c9359d2a5964a3f99abd2c7d) - @renovate[bot]
+- [update astral-sh/setup-uv action to v10.4.2 (#186)](https://github.com/RogerSelwyn/MS365-Teams/commit/99181ce16652863182ad3db785180737d700fc8b) - @renovate[bot]
+- [update github/codeql-action action to v4.39.6 (#187)](https://github.com/RogerSelwyn/MS365-Teams/commit/9dd58f4e1daca2c35a7d5e0ec05553aa9f0b3fe7) - @renovate[bot]
+- [update dependency ruff to v0.17.7 (#188)](https://github.com/RogerSelwyn/MS365-Teams/commit/bd00376691a945cff920568e59da151493d73c41) - @renovate[bot]
+
+### 📚 Documentation
+- [Exclude install instructions from marketplace readme](https://github.com/RogerSelwyn/MS365-Teams/commit/84c406e03fad328362d73c2c9890be00d4289913) - @RogerSelwyn
+
+### ✅ Test
+- [Change test HA to 2026.11.0](https://github.com/RogerSelwyn/MS365-Teams/commit/c112af23f731f8fa5412f72ad2c90554271306c8) - @RogerSelwyn
+- [Add testing support for personal accounts](https://github.com/RogerSelwyn/MS365-Teams/commit/b7d94455c8ffb755246a576b75e136a4c81c8feb) - @RogerSelwyn
+- [Update testing requirements](https://github.com/RogerSelwyn/MS365-Teams/commit/ce6aafb06beb10e722ac8692dd7873f9c2853a5d) - @RogerSelwyn
+
+### 🔖 Release
+- [Release v1.16.0](https://github.com/RogerSelwyn/MS365-Teams/commit/46d5d6934242684966d93e3c304f3ff804f9d72e) - @RogerSelwyn
+
+### Other
+- [Update README with Home Assistant Marketplace badge](https://github.com/RogerSelwyn/MS365-Teams/commit/575dd7d33039c758904ea9a49c82de988ddc67b7) - @RogerSelwyn
+- [Add renovate.json](https://github.com/RogerSelwyn/MS365-Teams/commit/b3c38d004fa2e9740922214032f812c226f0efa4) - @renovate[bot]
+
+
+
+
 ## v1.14.0 (2026/11/05)
 ### ✨ Enhancements
 - [Add External Secret support](https://github.com/RogerSelwyn/MS365-Teams/commit/dd718bd4080457476d4cb957250fb2a9a85cbb98) - @RogerSelwyn
