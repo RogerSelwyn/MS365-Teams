@@ -2,7 +2,6 @@
 
 import probatio
 
-from homeassistant.components.notify import ATTR_MESSAGE
 import homeassistant.helpers.config_validation as cv
 from O365.teams import Activity, Availability, PreferredAvailability  # pylint: disable=import-error, no-name-in-module
 
@@ -12,6 +11,7 @@ from .const_integration import (
     ATTR_CHAT_ID,
     ATTR_CONTENT_TYPE,
     ATTR_EXPIRATIONDURATION,
+    ATTR_MESSAGE,
     CONF_ALTERNATE_EMAIL,
     CONF_CHAT_ENABLE,
     CONF_STATUS_ENABLE,
